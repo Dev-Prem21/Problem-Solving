@@ -8,7 +8,7 @@ class Solution {
         }
         int sum = 0;
         for(int i=0;i<n;i++){
-            sum+=ways(i)*ways(n - 1 - i);
+            sum+=ways(i)*ways(n-1-i);
         }
         return sum;
     }
